@@ -1,0 +1,10 @@
+*.docx
+*.pdf
+*.png
+*.jpg
+data/m2
+data/images
+data/*.ipynb
+main/
+Gemini.md
+*.csv
